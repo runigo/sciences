@@ -51,15 +51,70 @@ Le potentiel peut être modifié en conséquence comme suit :
 \boxed{\left(\Box -k^2\right)\phi_i=-2\lambda|\phi|^2\phi_i
 }
 \]
-
+\begin{center}
  \begin{tikzpicture}[scale=1]
-\draw [thick] [->] (2,0.5) --++(0,2) node [right] {V};
+\draw [thick] [->] (0,-0.5) -- (0,3) node [right] {V};
+\draw [thick] [->] (-3,0) --(3,0) node [below] {$|\phi|$};
+\draw (0,0) node [below left] {O};
 %thick : gras ; very thick : très gras ; ultra thick : hyper gras
-\draw (2,0.5) node [left] {O};
-\draw [thick] [->] (2,0.5) --++(2,0) node [below] {$|\phi|$};
-\end{tikzpicture} 
+\draw [thick]  (-1.5,1.5) to[out=-60, in=180] (-0.8,0.7) to[out=0, in=180] (0,1.5)
+  node [above right] {$-|\phi|^2$}
+ to[out=0, in=180] (0.9,0.7) to[out=0, in=-110] (2,2.5) node [right] {$|\phi|^4$};
+\end{tikzpicture}
+\end{center}
+L'hamiltonien est désormais :
+\[
+\mc{H}_V=\sum_i\left[\frac{1}{2}\left(\partial^0\f_i\right)^2+\frac{1}{2}\mv{\nabla}
+\f_i^2-\frac{1}{2}k^2\f_i^2\right]+\frac{1}{4}(\f_1^2+\f_2^2)^2
+\]
+En définissant $u=|\f|^2$ pour simplifier, le minimum se situe en
+\[
+0=\frac{V}{u}=(-k^2+\l2u)\quad pour\quad u^0=\frac{k^2}{2\l},\quad
+\f^0=\sqrt\frac{k^2}{2\l}e^{i\t}
+\]
+\[
+et\quad\f^{0*}=\sqrt\frac{k^2}{2\l}e^{-i\t}\ ,
+\quad\ub{(\f_1^0+\f_2^0)\frac{1}{\sqrt{2}}}{\f^0}=\ub{\sqrt\frac{k^2}{2\l}}{R^0/\sqrt{2}}e^{i\t}
+\]
+Graphiquement,
+\[
+\left\|
+\begin{aligned}
+&\star\ pour\ \t=\left|\begin{matrix}0\\ \pi \end{matrix} \right .,\ \f^0_2=0,
+\ \f^0_1=\left|\begin{matrix}0\\ \pi \end{matrix} \right .,\ alors\ V\ minimum \\
+&\star\ dans\ le\ cas\ \f_2=0\ alors\ V(|\f|)=V(\f_1) \\
+&\star\ R^2=\f_1^2+\f_2^2=2|\f|^2\ (invariance\ par\ rotation) \\
+\end{aligned}
+\right .
+\]
+Le vide est infiniment dégénéré puisque LV est invariant sous la transformation :
+\[
+\tau_\a\left[\begin{matrix}\f(x)&\mapsto&\f'(x)&=&e^{i\a}\f(x)\\
+ \f^*(x)&\mapsto&\f^{*}{}'(x)&=&e^{-i\a}\f^{*}(x) \end{matrix}
+\right .
+\]
+$\phi_2 \equiv \sqrt{2} \,
+Im(\phi)$
+Le champ $\phi(x^{\nu})$ possède un vide fixe, par exemple en 
+$\phi_{\frac{\pi}{3}}^{0} =
+\sqrt{\frac{k^{2}}{\lambda^{2}}} \exp\{i \frac{\Pi}{3}\}$
+ et rompt donc spontanément la
+symétrie $\tau_{\alpha}$, $\phi_{\frac{\pi}{3}}^{0}
+ \not\to e^{i\alpha} \phi_{\frac{\pi}{3}}^{0}$.
 
-\subsection{} %\{} \{} \{} \[\] %\{} \[\]\left[\right]\[\]
+\subsection{Théorème de Goldstone}
+La solution pertinente est $\phi^0(x^\nu) +
+\overbrace{\delta\phi(x^\nu)}^{<< \phi^0}$, par analogie avec la théorie
+quantique des champs,
+\[
+\bra{0}\f^0(x)+\wt{\f}(x^*)[\wt{a},\wt{a}\dag]\ket{0}=\f^0
+\]
+D’un point de vue formel, il est pertinent d’envisager la forme $\mc{L}(\f)$
+pour la solution,
+ \[
+ \f(x^\n)=\f^0+\p(x^n)
+ \]
+\subsection{} %\{} \{} \{} \[\] %\{}{}{} \[\]\left[\right]\[\]\[\]\[\]\[\]
 \[
 \tag{}   %\{} \{} \{} \[\] %\{} \[\]\left[\right]\[\]\[\]\qquad\qquad
 \]
