@@ -1,15 +1,96 @@
-\section{}
+\section{Les spinors et leurs normalisations}
 
+Comme nous l’avons vu,
+\[
+\r=\ol{\p}\g^0\p=\p\dag\p=\frac{dP}{d^3x}\ent\int_Vd^3x\p\dag\p=
+\int_Vd^3x\frac{dP}{d^3x}=N_{part.}
+\]
+\[
+avec\ \p:\quad ue^{ip\ul{.}x}=u\Psi(\mv{x},t)\ ,\ |\Psi(\mv{x},t)|^2=\frac{dP}{d^3x},
+\]
+de sorte que,
+\[
+u_\mv{p}^{(m)}{}\dag u_\mv{p}^{(m)}\ub{\int_{V_{unit}}d^3x}{=1}=2E
+\]
+où $V_{unit}$ est un volume de référence. Ces relations se traduisent sous une
+forme plus compacte, en utilisant les conditions d’orthogonalité précédentes,
+\[
+\ub{u^{(n)}{}\dag}{||u||^2\geqslant 0} u^{(m)}=\d^{nm}2E,\ \forall m=1,...,4
+\ (et\ \ub{u^{(n)}}{E>0}\perp v^{(m)},\forall n,m)
+\]
+\[
+\begin{array}{ c c c c }
+(I) & u(-\mv{p})^{(n)}{}\dag u(-\mv{p})^{(m)} & = & \d^{nm}2E \\
+(II)& v(\mv{p})^{(n)}{}\dag v(\mv{p})^{(m)} & = & \d^{nm}\ub{2E}{E>0} \\
+\end{array}
+\]
+Les conditions ainsi dérivées permettent de déterminer les facteurs de normalisation,
+\[
+\begin{array}{ r c l }\cancel{}
+\ub{u^{(1)}{}\dag u^{(1)}}{2E(>0)}& = &
+|N_1|^2\left[1+p_3^2+p_1^2-(ip_2)^2\right]\frac{1}{(|E|+m)^2} \\
+  & = & |N_1|^2\left(\frac{\left[E^2+\cancel{m^2}+2Em\right]+
+\left[E^2-\cancel{m^2}\right]}{(|E|+m)^2}\right)\\
+  & = & |N_1|^2\frac{2E\cancel{\left[E+m\right]}}{(|E|+m)^2} \\
+\end{array}
+\]
+\[
+de\ sorte\ que \qquad\boxed{N_1=(E+m)^\frac{1}{2}}
+\]
+\[
+v^{(1)}{}\dag v^{(1)} = |N_4|^2\left((|E|+m)^2\left[p_1^2-(ip_2)^2+p_3^2\right]+1\right)
+ \quad \ent \quad |N_4|=|N_1|=|N_2|=|N_3|
+\]
+Conditions de normalisation sur $\ol{u},\ol{v}$ :
+\[\boxed{\ol{u}^{(n)}u^{(m)}=\d^{nm}2m}\qquad[n,m=1,2]\]
+\[\boxed{\ol{v}^{(n)}v^{(m)}=-\d^{nm}2m}\qquad[n,m=1,2]\]
+Exercice : Démonstration.\\
+Le spinor $\ol{u}$ nécessite l’équation de Dirac pour obtenir des informations le concernant,
+\[
+(\cancel{p}-m)u=0,\qquad u\dag(\gm{}\dag p_\m-m)\ub{\g^0}{\times\g^0}=0,
+\qquad u\dag\g^0(\gm p_\m-m)=0
+\]
+\[\boxed{\ol{u}(\cancel{p}-m)}\qquad\boxed{\ol{v}(\cancel{p}+m)}\tag{16}
+\]
+Cette commutation est nécessaire : $\gm{}\dag\g^0=\g^0\gm$
+\[
+Relation\ correcte : \left\{\begin{array}{ ccccc }
+ \m & = & 0 & : & \g^{0(\dagger)}\g^0=\g^0\g^0\\
+ \m & \neq & 0 & : & \ub{\g^{k\dagger}}{=-\g^k}\g^0-\g^0\g^k=0\\
+\end{array}
+\right .
+\]
+\[\left .
+\begin{array}{ r c c c l }
+Eq(16)^{n}\times\g^0u^{(m)}&:&\ol{u}(\gm p_\m-m)\g^0u& = & 0 \\
+\ol{u}^{n}\g^0Eq(10)^{m}&:&\ol{u}\g^0u(\gm p_\m-m)& = & 0\\
+\end{array}
+\right| \grave{a}\ ajouter\]
+\[
+\ub{\ol{u}\g^0p_0\g^0u+\ol{u}\g^0\g^0p_0u}{-2\ol{u}up_0-2(u\dag\ub{\g^0)\g_0}{1}um=0}+
+\cancel{\ob{\ol{u}\g^kp^k\g^0}{-p_k\g^0\g^k}u}+\cancel{\ol{u}\g^0\g^kp_ku}-2\ol{u}\g^0um=0
+\]
+On obtient ainsi,
+\[
+\ol{u}^{(n)}u^{(m)}=\frac{m}{\cancel{E}}\ub{\ol{u}^{(n)}{}\dag u^{(m)}}{2\cancel{E}\d^{nm}}
+\]
+Relations de complétude :
+\[
+\boxed{\sum_{n=1,2}u_i^{(n)}(\mv{p})\ol{u}_j^{(n)}(\mv{p})=\cancel{p}+m\big|_{ij}}
+\]
+\[
+\boxed{\sum_{n=1,2}v_i^{(n)}(\mv{p})\ol{v}_j^{(n)}(\mv{p})=\cancel{p}+m\big|_{ij}}
+\]
+Démonstration :
 
-
-%%%%%%%%%%%%%%%%%%%%%%\{}\{}\{}\{}\{}{}{}{}{} \[\]\[\]\[\]\[\]\[\]\[\]\[\]
+%%%%%%%%%%%%%%%%%%%%%%\{}\{}\{}{} \[\]\ub{}{}\ob{}{}
 \[
 \begin{array}{ r c l }
   & = &  \\  & = &  \\  & = &  \\
 \end{array}
 \]
 \[
-\tag{}  \qquad
+\tag{} \boxed{
+} \qquad %\{} \{} \{} \[\] \qquad %\{} \[\]\left[\right]
 \]
-
 
