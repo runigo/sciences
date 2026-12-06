@@ -82,15 +82,42 @@ Relations de complétude :
 \boxed{\sum_{n=1,2}v_i^{(n)}(\mv{p})\ol{v}_j^{(n)}(\mv{p})=\cancel{p}+m\big|_{ij}}
 \]
 Démonstration :
-
-%%%%%%%%%%%%%%%%%%%%%%\{}\{}\{}{} \[\]\ub{}{}\ob{}{}
 \[
-\begin{array}{ r c l }
-  & = &  \\  & = &  \\  & = &  \\
-\end{array}
+N\left(1,0,-\frac{p_3}{E+m},-\frac{p_1-ip_2}{E+m}\right )\longleftarrow \ol{u}_j^{1}=
+u\dag\g_0=u\dag\begin{pmatrix}1&&&\\&1&&\\&&-1&\\&&&-1\end{pmatrix}
 \]
 \[
-\tag{} \boxed{
-} \qquad %\{} \{} \{} \[\] \qquad %\{} \[\]\left[\right]
+N\begin{pmatrix}1\\0\\\frac{1}{E+m}\begin{pmatrix}p_3\\p_1+ip_2\end{pmatrix}
+\end{pmatrix}\begin{pmatrix}
+1&0&-\frac{p_3}{E+m}&-\frac{p_1-ip_2}{E+m}\\
+0&0&0&0\\
+\frac{p_3}{E+m}&0&-\frac{p_3^2}{(E+m)^2}&-\frac{p_3(p_1-ip_2)}{(E+m)^2}\\
+\frac{p_1+ip_2}{E+m}&0&-\frac{p_3(p_1+ip_2)}{(E+m)^2}&-\frac{p_1^2+p_2^2}{(E+m)^2}
+\end{pmatrix}
 \]
-
+\[
+N\begin{pmatrix}1\\0\\\frac{1}{E+m}\begin{pmatrix}p_1-ip_2\\-p_3\end{pmatrix}
+\end{pmatrix}\begin{pmatrix}
+0&0&0&0\\
+0&1&-\frac{p_1+ip_2}{E+m}&\frac{p_3}{E+m}\\
+0&\frac{p_1-ip_2}{E+m}&-\frac{p_1^2+p_2^2}{(E+m)^2}&\frac{p_3(p_1-ip_2)}{(E+m)^2}\\
+0&-\frac{p_3}{E+m}&\frac{p_3(p_1+ip_2)}{(E+m)^2}&-\frac{p_3^2}{(E+m)^2}
+\end{pmatrix}
+\]
+\[\begin{pmatrix}
+1&0&-\frac{p_3}{\cancel{E+m}}&-\frac{p_1-ip_2}{\cancel{E+m}}\\
+0&1&-\frac{p_1+ip_2}{\cancel{E+m}}&\frac{p_3}{\cancel{E+m}}\\
+\frac{p_3}{\cancel{E+m}}&\frac{p_1-ip_2}{\cancel{E+m}}&-\frac{\mv{p}^2}{(E+m)\cancel{^2}}&0\\
+\frac{p_1+ip_2}{E+m}&-\frac{p_3}{\cancel{E+m}}&0&-\frac{\mv{p}^2}{(E+m)\cancel{^2}}
+\end{pmatrix}
+\]
+avec,
+\[
+-\frac{\mv{p}^2}{(E+m)\cancel{^2}}:-\frac{E^2-m^2}{E+m}=-\frac{(E-m)(E+m)}{E+m}=m-E
+\]
+À comparer avec,
+\[
+\cancel{p}+m=\ub{p_\m\gm}{p_0\b+p_k\b\a^k}+m=
+\begin{pmatrix}p_0+m&p_k\s^k\\-p_k\s^k&-p_0+m\end{pmatrix}=
+\begin{pmatrix}E+m&-p_k\s^k\\p_k\s^k&m-E\end{pmatrix}
+\]
