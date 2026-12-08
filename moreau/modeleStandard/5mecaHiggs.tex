@@ -111,12 +111,102 @@ quantique des champs,
 \]
 D’un point de vue formel, il est pertinent d’envisager la forme $\mc{L}(\f)$
 pour la solution,
- \[
- \f(x^\n)=\f^0+\p(x^n)
- \]
-\subsection{} %\{} \{} \{} \[\] %\{}{}{} \[\]\left[\right]\[\]\[\]\[\]\[\]
 \[
-\tag{}   %\{} \{} \{} \[\] %\{} \[\]\left[\right]\[\]\[\]\qquad\qquad
+\f(x^\n)=\f^0+\ub{\p(x^n)}{(\p_1+i\p_2)\frac{2}{\sqrt{2}}}\qquad 
+avec\ \p_{1,2}\neq\f_{1,2}\qquad  o\grave{u}\ \f_{1,2}^0\ est\ le\  minimum
 \]
+\[
+\mc{L}^{SB}_V=\sum_i\frac{1}{2}\dm\p_i\partial^\m\p_i-V(|\f|^2)
+\]
+avec le potentiel,
+\[
+\begin{array}{ c c l }
+V(|\f|^2)&=&-k^2u+\l u^2\\
+&=&\l(-2uv^2+u^2)\\
+&=&\l\Big((u-v)^2-v^4\Big)\\
+&=&\l\Big((|\f|^2+\sqrt{2}v\p_1)^2-v^4\Big)\\
+\end{array}
+\]
+une fois que l’on a exprimé,
+\[
+u=(v+\p)(v+\p^*)=v^2+|\f|^2+v(\p+\p^*)=v^2+|\f|^2+v\sqrt{2}\p_1
+\]
+où $\phi^0 = v e^{i0}$.
 
+En négligeant les termes d’ordre supérieur ($\d\f^{3,4,...}$) et la constante
+v$^4$ [énergie du vide] qui ne contribue pas aux équations de Mécanique des corps
+célestes,
+\[
+\mc{L}^{SB}_V=\frac{1}{2}\dm\p_2\partial^\m\p_2+\frac{1}{2}\dm\p_1\partial^\m\p_1
+-\ub{2\l v^2}{>0,\ masse\ 2\sqrt\l v=\sqrt{2}k}\p^2_1
+\]
+le théorème de Goldstone prédit en effet que lorsqu’un lagrangien est invariant
+sous une transformation continue qui est rompue par le vide, il existe un champ
+scalaire réel et sans masse dans la théorie : le boson de Goldstone (ici
+$\psi_2$). L’autre champ scalaire (réel), $\psi_1$, acquiert une masse par la
+rupture spontanée de la symétrie.
+
+\subsection{Couplages de Yukawa}
+Introduisons des champs spinoriels afin d’étudier l’impact de la rupture spontanée
+de symétrie sur ceux-ci.
+\[
+\mc{L}=\mc{L}_V+\mc{L}_\p^{libre}+\mc{L}_Y=\mc{L}_V+i\sum_{i=1}^2\ol{\Psi}_i\gm\dm\Psi_i
+-Y\f\ol{\Psi}_1\Psi_2-Y^*\f^*\ol{\Psi}_2\Psi_1
+\]
+Pas de nouveau champ scalaire Le scalaire H = HV est (toujours) minimisé par
+$\f^0=\ob{\sqrt\frac{k^2}{2\l}}{v}e^{i0}$
+
+et pas de $\p^0+\p(x^v)$ , ce qui signifie que $\p^0=0$, car $T\p^0\neq\p^0$ briserait
+la symétrie de Lorentz.
+
+$\mc{L}$ est invariant sous la transformation,
+\[
+\t^\p_\a\left[\begin{array}{ c c c c c c c }
+\f&\mapsto&e^{i\a}&;&\f^*&\mapsto&e^{i\a}\f^* \\
+\Psi_1&\mapsto&e^{i\a}&;&\ol{\Psi}_1&\mapsto&e^{i\a}\ol{\Psi}_1 \\
+\Psi_2&\mapsto&e^{i\a}&;&\ol{\Psi}_2&\mapsto&e^{i\a}\ol{\Psi}_2 \\
+\end{array}\right .
+\]
+En choisissant une transformation absorbant $\psi_2$,
+\[
+\f\mapsto\left[\ub{\f_0}{non\ transform\acute{e}}+(\p_1+i\p_2)\frac{1}{\sqrt{2}}\right]e^{i\a} 
+\]
+on obtient le lagrangien, en remplaçant $\phi(x)$ par $[v + \psi_1(x)]/\sqrt{2}$
+\[
+\mc{L}_V\mapsto\mc{L}_V^{SB},\ \mc{L}^{libre}_\Psi\mapsto\mc{L}^{libre}_\Psi
+\]
+\[
+\mc{L}_Y\mapsto\ub{-Y_Vv\ol{\Psi}_1\Psi_2-Y_V^*v\ol{\Psi}_2\Psi_1}{termes\ de\ masse\ mixtes}
+\ub{-\frac{1}{\sqrt{2}}Y\p_1\ol{\Psi}_1\Psi_2-\frac{1}{\sqrt{2}}Y^*\p_1\ol{\Psi}_2\Psi_1}
+{Termes\ d'interaction\ "Higgs-mati\grave{e}re"}
+\]
+Un scénario plus réaliste : le Modèle standard
+
+- La symétrie est de type de jauge (transformation locale) : $\tau_{\alpha} \mapsto
+\tau_{\alpha(x)}$.
+
+- Le degré de liberté $\psi_2$ est absorbé dans la polarisation longitudinale des bosons de jauge
+massifs (dans ce qu’on appelle la jauge de London, la jauge physique ou la jauge unitaire).
+
+- Le groupe de rupture U(1) $\rightarrow$ X est élevé au rang de SU(2)$_L$ $\times$ U(1)$_Y$ $\rightarrow$ U(1)Q.
+
+- Le boson de Higgs (h) et les bosons de Goldstone (G) proviennent d’un doublet SU(2)L de
+ce type,
+\[
+H=\begin{pmatrix}
+G^+_1+iG^+_2\\
+\frac{v+h}{\sqrt{2}}+iG^0
+\end{pmatrix}
+\begin{array}{ c l }
+\rightarrow&m_{W^\pm}\\
+\rightarrow&m_{Z^0}\\
+\end{array}
+\]
+et le couplage de Yukawa du lagrangien prend désormais la forme suivante :
+\[
+-Y_t\ol{\begin{pmatrix}t_L\\b_L\end{pmatrix}}
+\begin{pmatrix}H^+\\H^0\end{pmatrix}t_R\ni\mc{L}
+\]
+Le mécanisme de Higgs s’applique également à la supraconductivité et est alors appelé
+effet Meissner.
 
