@@ -37,7 +37,7 @@ $H_m(\phi_i)\geqslant 0$ atteint son minimum à zéro pour les champs uniques $\
 \subsubsection{Auto-interaction}
 Le potentiel peut être modifié en conséquence comme suit :
 \[
-\mc{L}_V=\dm\phi\partial^\mu\phi^*-V\ , \qquad V(\phi)=_k^2|\phi|^2+\lambda|\phi|^4
+\mc{L}_V=\dm\phi\partial^\mu\phi^*-V\ , \qquad V(\phi)=-k^2|\phi|^2+\lambda|\phi|^4
 \]
 
 \[
@@ -53,13 +53,15 @@ Le potentiel peut être modifié en conséquence comme suit :
 \]
 \begin{center}
  \begin{tikzpicture}[scale=1]
-\draw [thick] [->] (0,-0.5) -- (0,3) node [right] {V};
-\draw [thick] [->] (-3,0) --(3,0) node [below] {$|\phi|$};
-\draw (0,0) node [below left] {O};
-%thick : gras ; very thick : très gras ; ultra thick : hyper gras
-\draw [thick]  (-1.5,1.5) to[out=-60, in=180] (-0.8,0.7) to[out=0, in=180] (0,1.5)
-  node [above right] {$-|\phi|^2$}
- to[out=0, in=180] (0.9,0.7) to[out=0, in=-110] (2,2.5) node [right] {$|\phi|^4$};
+ %\shorthandoff{:}
+% Axes
+ \draw [thick] [->] (0,-0.5) -- (0,3) node [right] {V};
+ \draw [thick] [->] (-3,0) --(3,0) node [below] {$|\phi|$};
+ \draw (0,0) node [below left] {O};
+% Courbe
+ \draw[red, domain=-5:6] plot (\x/3, 1.5 - 0.15*\x*\x + 0.007*\x*\x*\x*\x);
+ \draw (0,1.5) node  [above right] {$-|\phi|^2$};
+% node [right] {$|\phi|^4$};
 \end{tikzpicture}
 \end{center}
 L'hamiltonien est désormais :
@@ -93,11 +95,22 @@ Le vide est infiniment dégénéré puisque LV est invariant sous la transformat
  \f^*(x)&\mapsto&\f^{*}{}'(x)&=&e^{-i\a}\f^{*}(x) \end{matrix}
 \right .
 \]
-$\phi_2 \equiv \sqrt{2} \,
-Im(\phi)$
+$\phi_2 \equiv \sqrt{2} \,Im(\phi)$
+
+\begin{center}
+ \begin{tikzpicture}[scale=1]
+% Axes
+ \draw [thick] [->] (0,-0.5) -- (0,3) node [right] {V};
+ \draw [thick] [->] (-3,0) --(3,0) node [below] {$\phi_1 \equiv \sqrt{2} \,Re(\phi)$};
+ \draw [thick] [->] (1.5,1) --(-3,-2) node [below] {$\phi_2 \equiv \sqrt{2} \,Im(\phi)$};
+ \draw (0,0) node [below left] {O};
+% Courbe
+% node [right] {$|\phi|^4$};
+\end{tikzpicture}
+\end{center}
 Le champ $\phi(x^{\nu})$ possède un vide fixe, par exemple en 
 $\phi_{\frac{\pi}{3}}^{0} =
-\sqrt{\frac{k^{2}}{\lambda^{2}}} \exp\{i \frac{\Pi}{3}\}$
+\sqrt{\frac{k^{2}}{\lambda^{2}}} \exp\{i \frac{\pi}{3}\}$
  et rompt donc spontanément la
 symétrie $\tau_{\alpha}$, $\phi_{\frac{\pi}{3}}^{0}
  \not\to e^{i\alpha} \phi_{\frac{\pi}{3}}^{0}$.
